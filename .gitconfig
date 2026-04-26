@@ -1,0 +1,14 @@
+[include]
+    path = aliases.gitconfig
+[core]
+    editor = vi
+[init]
+    defaultBranch = main
+[fetch]
+    prune = true
+[rebase]
+    autosquash = true
+[color]
+    ui = auto
+[push]
+    default = simple
