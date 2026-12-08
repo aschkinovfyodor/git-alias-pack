@@ -36,6 +36,7 @@ run_expect() {
 run_expect 0 bash "$repo_root/bin/git-guard-push.sh" --help
 run_expect 3 bash "$repo_root/bin/git-guard-push.sh" --force
 run_expect 4 bash "$repo_root/bin/git-guard-push.sh" --force-with-lease origin main
+run_expect 4 bash "$repo_root/bin/git-guard-push.sh" --force-with-lease origin release/1.0
 
 if [[ "$failures" -ne 0 ]]; then
   echo "$failures check(s) failed" >&2
